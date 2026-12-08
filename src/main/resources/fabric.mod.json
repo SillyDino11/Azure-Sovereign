@@ -7,6 +7,7 @@
 	"authors": ["SillyDino11"],
 	"license": "All-Rights-Reserved",
 	"environment": "*",
+"accessWidener": "azuresovereign.classtweaker",
 	"entrypoints": {
 		"main": ["dev.azuresovereign.AzureSovereign"],
 		"client": ["dev.azuresovereign.client.AzureSovereignClient"]
