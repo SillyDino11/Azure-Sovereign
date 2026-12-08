@@ -3,6 +3,7 @@ plugins {
 }
 
 loom {
+	accessWidenerPath = file("src/main/resources/azuresovereign.classtweaker")
 	splitEnvironmentSourceSets()
 	mods {
 		"azuresovereign" {
