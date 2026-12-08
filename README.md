@@ -1,7 +1,6 @@
 # Azure Sovereign (Fabric, Minecraft 26.3)
 
 A fan-made space-sorcerer moveset inspired by Gojo's kit in Jujutsu Shenanigans, with original move names.
-Not yet compiled or play-tested.
 
 ## Build the jar
 Option A, on a computer: install JDK 25, then run `./gradlew build` (Windows: `gradlew.bat build`).
