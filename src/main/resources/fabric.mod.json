@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "azuresovereign",
+	"version": "${version}",
+	"name": "Azure Sovereign",
+	"description": "A space-bending sorcerer moveset with an awakening. Fan-made.",
+	"authors": ["SillyDino11"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.azuresovereign.AzureSovereign"],
+		"client": ["dev.azuresovereign.client.AzureSovereignClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
