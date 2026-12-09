@@ -42,7 +42,14 @@ public class AzureSovereign implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		Net.registerTypes();
-
+				ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
+			ServerPlayer player = handler.getPlayer();
+			Sorcerer s = get(player);
+			s.enabled = true;
+			LEVELS.put(player.getUUID(), player.level());
+			sync(player, s);
+		});
+		
 		ServerPlayNetworking.registerGlobalReceiver(Net.UseMove.TYPE, (payload, context) -> use(context.player(), payload.slot(), payload.click()));
 		ServerTickEvents.END_SERVER_TICK.register(AzureSovereign::tick);
 		ServerPlayConnectionEvents.DISCONNECT.register((handler, server) -> {
